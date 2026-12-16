@@ -68,7 +68,7 @@ def create_accounts():
 # READ AN ACCOUNT
 ######################################################################
 
-@app.route("/accounts/<int:account_id>", methods = ["GET"])
+@app.route("/accounts/<int:account_id>", methods=["GET"])
 def get_accounts(account_id):
     """This is used to read accounts based on ID"""
     app.logger.info("Request to read Account ID: ", account_id)
