@@ -2,6 +2,9 @@
 
 ## devops-capstone-project
 
+![Build Status](https://github.com/osamaEA/devops-capstone-project/actions/workflows/ci-build.yaml/badge.svg)
+
+
 This repository contains the customer accounts microservice for an e-commerce platform. Built with Python and Flask, it provides a well-formed REST API to create, read, update, delete, and list customer accounts (storing basic customer information such as names and addresses) for consumption by other microservices.
 
 
