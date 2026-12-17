@@ -136,7 +136,6 @@ class TestAccountService(TestCase):
 
     def test_read_an_account_not_exist(self):
         """It should read an account that does not exist"""
-        account = self._create_accounts(1)[0]
         resp = self.client.get(f"{BASE_URL}/0", content_type="application/json")
         self.assertEqual(resp.status_code, status.HTTP_404_NOT_FOUND)
 
